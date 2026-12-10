@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-12-09T20:51:58.722Z",
+ "updatedAt": "2026-12-10T09:31:54.491Z",
  "items": [
+  {
+   "id": "5a9b924bdf56",
+   "title": "(한국교육과정평가원) 2027학년도 대학수학능력시험 채점 결과",
+   "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&m=020402&s=moe&opType=N",
+   "date": "2026-12-10T03:00:00.000Z",
+   "firstSeen": "2026-12-10T09:31:54.491Z",
+   "source": "교육부 보도자료",
+   "sourceId": "moe",
+   "summary": "",
+   "categories": [
+    "suneung"
+   ]
+  },
   {
    "id": "4022a45f9261",
    "title": "정시 합격 예측서비스(EBSi) 실시, 나에게 맞는 대입 전략을 무료로 지원한다",
@@ -51,6 +64,19 @@
    "summary": "1. 2027학년도 전기고등학교(특성화고, 예술고) 추가 모집 인원(붙임 참조) 2. 추가 모집 일정 가. 추가모집 원서접수: 2027. 1. 6.(수) ~ 1. 7.(목) 나. 추가모집 신입생전형: 2027. 1. 8.(금) 다. 추가모집 합격자 발표: 2027. 1. 12.(화) 라",
    "categories": [
     "jeongsi",
+    "highschool"
+   ]
+  },
+  {
+   "id": "c67528d893f8",
+   "title": "[안내] 장평고등학교(평준화 5학군) 개교 및 신입생 입교 일정 안내",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=67",
+   "date": "2026-12-09T03:00:00.000Z",
+   "firstSeen": "2026-12-10T09:31:54.491Z",
+   "source": "경상남도교육청 고입포털",
+   "sourceId": "hs-gyeongnam",
+   "summary": "",
+   "categories": [
     "highschool"
    ]
   },
@@ -3208,19 +3234,6 @@
    "firstSeen": "2026-09-28T08:37:12.571Z",
    "source": "세종시교육청 공지사항",
    "sourceId": "hs-sejong",
-   "summary": "",
-   "categories": [
-    "highschool"
-   ]
-  },
-  {
-   "id": "f0d038b4b328",
-   "title": "2026학년도 고등학교 입학전형을 위한 각종 서식 및 부록",
-   "url": "https://home.pen.go.kr/hischool/na/ntt/selectNttInfo.do?mi=12446&bbsId=4006&nttSn=955500",
-   "date": "2025-11-05T03:00:00.000Z",
-   "firstSeen": "2026-09-28T08:37:12.571Z",
-   "source": "부산시교육청 고입포털",
-   "sourceId": "hs-busan",
    "summary": "",
    "categories": [
     "highschool"
