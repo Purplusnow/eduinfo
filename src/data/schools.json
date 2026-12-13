@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T14:45:02.139Z",
+ "updatedAt": "2026-12-13T05:56:45.763Z",
  "items": [
   {
    "id": "7010057",
@@ -7633,7 +7633,7 @@
    "founding": "사립",
    "coed": "남여공학",
    "address": "전남광주통합특별시 광산구 고봉로 812",
-   "homepage": "http://kwangil.gen.hs.kr"
+   "homepage": "nkwangil.jge.hs.kr"
   },
   {
    "id": "7140330",
@@ -7644,7 +7644,7 @@
    "founding": "사립",
    "coed": "여",
    "address": "전남광주통합특별시 북구 금호로40번길 40",
-   "homepage": "http://gshin.gen.hs.kr"
+   "homepage": "https://gshin.jge.hs.kr/"
   },
   {
    "id": "7140319",
@@ -7787,7 +7787,7 @@
    "founding": "공립",
    "coed": "여",
    "address": "전남광주통합특별시 서구 상무대로1014번길 43",
-   "homepage": "http://kwangju-g.gen.hs.kr"
+   "homepage": "https://nkwangju-g.jge.hs.kr/kwangju-g_hs/main.do"
   },
   {
    "id": "7140359",
@@ -7864,7 +7864,7 @@
    "founding": "공립",
    "coed": "남",
    "address": "전남광주통합특별시 북구 독립로237번길 33",
-   "homepage": "http://nilgo.gen.hs.kr"
+   "homepage": "http://nilgo.jge.hs.kr"
   },
   {
    "id": "7140339",
@@ -7952,7 +7952,7 @@
    "founding": "사립",
    "coed": "여",
    "address": "전남광주통합특별시 남구 서문대로 742번길 13",
-   "homepage": "daegwang.gen.hs.kr"
+   "homepage": "ndaegwang.jge.hs.kr"
   },
   {
    "id": "7140343",
@@ -7963,7 +7963,7 @@
    "founding": "사립",
    "coed": "여",
    "address": "전남광주통합특별시 남구 서문대로663번길 37",
-   "homepage": "http://daesung.jge.hs.kr"
+   "homepage": "http://ndaesung.jge.hs.kr"
   },
   {
    "id": "7140382",
@@ -7985,7 +7985,7 @@
    "founding": "사립",
    "coed": "남여공학",
    "address": "전남광주통합특별시 광산구 사이동길 16",
-   "homepage": "http://kdm.gen.hs.kr"
+   "homepage": "http://nkdm.jge.hs.kr"
   },
   {
    "id": "7140344",
@@ -8051,7 +8051,7 @@
    "founding": "사립",
    "coed": "남여공학",
    "address": "전남광주통합특별시 광산구 어등대로529번길 37",
-   "homepage": "bomun.gen.hs.kr"
+   "homepage": "nbomun.jge.hs.kr"
   },
   {
    "id": "7140394",
@@ -8172,7 +8172,7 @@
    "founding": "공립",
    "coed": "남여공학",
    "address": "전남광주통합특별시 광산구 장덕로 75",
-   "homepage": "http://nseongdeok.gen.hs.kr"
+   "homepage": "http://nseongdeok.jge.hs.kr"
   },
   {
    "id": "7140349",
@@ -8183,7 +8183,7 @@
    "founding": "사립",
    "coed": "남",
    "address": "전남광주통합특별시 남구 송암로 73",
-   "homepage": "songwon.gen.hs.kr"
+   "homepage": "nsongwon.gen.hs.kr"
   },
   {
    "id": "7140399",
@@ -8194,7 +8194,7 @@
    "founding": "사립",
    "coed": "남여공학",
    "address": "전남광주통합특별시 남구 송암로 73",
-   "homepage": "songwon-gc.gen.hs.kr"
+   "homepage": "https://nsongwon-ft.jge.hs.kr/"
   },
   {
    "id": "7140350",
@@ -8205,7 +8205,7 @@
    "founding": "사립",
    "coed": "여",
    "address": "전남광주통합특별시 남구 송암로 73",
-   "homepage": "songwon-g.gen.hs.kr"
+   "homepage": "https://nsongwon-g.jge.hs.kr"
   },
   {
    "id": "7140381",
@@ -8249,7 +8249,7 @@
    "founding": "공립",
    "coed": "남여공학",
    "address": "전남광주통합특별시 광산구 임방울대로165번길 17",
-   "homepage": "http://unnam.gen.hs.kr"
+   "homepage": "https://nunnam.jge.hs.kr/"
   },
   {
    "id": "7140380",
@@ -8271,7 +8271,7 @@
    "founding": "공립",
    "coed": "남",
    "address": "전남광주통합특별시 서구 상무공원로 32",
-   "homepage": "http://jeonnam.gen.hs.kr"
+   "homepage": "https://njeonnam.jge.hs.kr/"
   },
   {
    "id": "7140358",
@@ -8348,7 +8348,7 @@
    "founding": "사립",
    "coed": "여",
    "address": "전남광주통합특별시 동구 지산로 36",
-   "homepage": "http://nchosun-g.gen.hs.kr/"
+   "homepage": "http://nchosun-g.jge.hs.kr/"
   },
   {
    "id": "7140377",
@@ -13814,7 +13814,7 @@
    "track": null,
    "founding": "공립",
    "coed": "남여공학",
-   "address": "경기도 파주시 물향기1로 194",
+   "address": "경기도 파주시 물향기1로 141",
    "homepage": "http://"
   },
   {
@@ -20173,7 +20173,7 @@
    "founding": "공립",
    "coed": "여",
    "address": "전북특별자치도 전주시 덕진구 송천중앙로 170",
-   "homepage": "http://www.solnae.hs.kr"
+   "homepage": "https://school.jbedu.kr/solnae/"
   },
   {
    "id": "8321101",
@@ -21593,6 +21593,17 @@
    "coed": "남여공학",
    "address": "전남광주통합특별시 보성군 득량면 예당길 155-12",
    "homepage": "http://yedang.hs.jne.kr"
+  },
+  {
+   "id": "7140438",
+   "name": "오룡고등학교",
+   "region": "전남광주통합특별시(전남)",
+   "type": "일반고",
+   "track": null,
+   "founding": "공립",
+   "coed": "남여공학",
+   "address": "전라남도 무안군 일로읍 오룡번영로 62",
+   "homepage": "http://"
   },
   {
    "id": "7140249",
