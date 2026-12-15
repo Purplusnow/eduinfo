@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-12-14T13:58:11.056Z",
+ "updatedAt": "2026-12-15T11:59:17.761Z",
  "items": [
+  {
+   "id": "3854e8499203",
+   "title": "[전후기 학교장전형 고등학교용] 고입전형 지원 온라인 시스템 사용자 매뉴얼",
+   "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=70",
+   "date": "2026-12-15T03:00:00.000Z",
+   "firstSeen": "2026-12-15T11:59:17.761Z",
+   "source": "경상남도교육청 고입포털",
+   "sourceId": "hs-gyeongnam",
+   "summary": "",
+   "categories": [
+    "highschool"
+   ]
+  },
   {
    "id": "9e43708864af",
    "title": "경기도교육청, 사교육 경감·잠재력 중심 선발을 위한 과학고 입학전형 공청회 개최",
@@ -342,7 +355,7 @@
   },
   {
    "id": "49b3144b4629",
-   "title": "고등학교 입학전형 지침 및 이중지원 예방",
+   "title": "[안내] 고등학교 입학전형 지침 및 이중지원 예방",
    "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=60",
    "date": "2026-11-20T03:00:00.000Z",
    "firstSeen": "2026-11-20T11:33:16.403Z",
@@ -1205,7 +1218,7 @@
   },
   {
    "id": "a97b8064b30a",
-   "title": "특례입학전형 안내",
+   "title": "[안내] 특례입학전형 및 서식",
    "url": "https://highschool.gne.go.kr/s10/hsa/archive/noticeDetail.do?boardSeq=54",
    "date": "2026-09-21T03:00:00.000Z",
    "firstSeen": "2026-09-28T08:37:12.571Z",
