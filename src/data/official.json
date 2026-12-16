@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T11:59:17.761Z",
+ "updatedAt": "2026-12-16T05:55:17.323Z",
  "items": [
   {
    "id": "3854e8499203",
@@ -22,6 +22,19 @@
    "firstSeen": "2026-12-14T13:58:11.056Z",
    "source": "경기도교육청 보도자료",
    "sourceId": "hs-gyeonggi",
+   "summary": "",
+   "categories": [
+    "highschool"
+   ]
+  },
+  {
+   "id": "8acd1733cc54",
+   "title": "2027학년도 평준화지역 일반고 배정예정자(1. 6.) 및 배정학교(1. 15.) 발표 일정 알림",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10889&bbsId=1618&nttSn=3392384",
+   "date": "2026-12-14T03:00:00.000Z",
+   "firstSeen": "2026-12-16T05:55:17.323Z",
+   "source": "인천시교육청 고등학교입학자료실",
+   "sourceId": "hs-incheon",
    "summary": "",
    "categories": [
     "highschool"
