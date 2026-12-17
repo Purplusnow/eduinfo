@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T00:01:39.112Z",
+ "updatedAt": "2026-12-17T05:47:25.667Z",
  "items": [
   {
    "id": "7010057",
@@ -3511,17 +3511,6 @@
    "homepage": "http://hs.sen.hs.kr"
   },
   {
-   "id": "       ",
-   "name": "(가칭)명지3고등학교",
-   "region": "부산광역시",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "부산광역시 부산진구 화지로 12",
-   "homepage": "http://"
-  },
-  {
    "id": "7150119",
    "name": "가야고등학교",
    "region": "부산광역시",
@@ -4103,17 +4092,6 @@
    "coed": "남여공학",
    "address": "부산광역시 서구 망양로33번길 12",
    "homepage": "http://www.saja.hs.kr/"
-  },
-  {
-   "id": "7150757",
-   "name": "부산가람고등학교",
-   "region": "부산광역시",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "부산광역시 강서구 영강길81번길 24",
-   "homepage": "http://"
   },
   {
    "id": "7150099",
@@ -6800,17 +6778,6 @@
    "homepage": "inje.icehs.kr"
   },
   {
-   "id": "7310644",
-   "name": "인천검단가온고등학교",
-   "region": "인천광역시",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "인천광역시 검단구 고산후로310번길 16",
-   "homepage": "http://"
-  },
-  {
    "id": "7310057",
    "name": "인천고등학교",
    "region": "인천광역시",
@@ -8371,17 +8338,6 @@
    "coed": "남여공학",
    "address": "전남광주통합특별시 서구 풍암신흥로39번길 20",
    "homepage": "http://pungam.gen.hs.kr"
-  },
-  {
-   "id": "7140437",
-   "name": "하남고등학교",
-   "region": "전남광주통합특별시(광주)",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "전남광주통합특별시 광산구 고봉로 138",
-   "homepage": "http://"
   },
   {
    "id": "7140356",
@@ -10969,17 +10925,6 @@
    "homepage": "https://dasan.goeic.kr/"
   },
   {
-   "id": "7531627",
-   "name": "다산한강고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 남양주시 경춘로 402-1",
-   "homepage": "http://"
-  },
-  {
    "id": "7531604",
    "name": "다율고등학교",
    "region": "경기도",
@@ -11154,17 +11099,6 @@
    "coed": "남여공학",
    "address": "경기도 부천시 삼작로256번길 53-3",
    "homepage": "dodang-h.goebc.kr"
-  },
-  {
-   "id": "7531625",
-   "name": "도둔고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 양주시 고덕로 15",
-   "homepage": "http://"
   },
   {
    "id": "7531165",
@@ -11594,17 +11528,6 @@
    "coed": "남여공학",
    "address": "경기도 하남시 미사강변한강로 210",
    "homepage": "https://misa-h.goegh.kr"
-  },
-  {
-   "id": "7531628",
-   "name": "바른고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 오산시 북삼미로 119",
-   "homepage": "http://"
   },
   {
    "id": "7530847",
@@ -12916,17 +12839,6 @@
    "homepage": "https://sindong-h.goehs.kr/"
   },
   {
-   "id": "7531629",
-   "name": "신백고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 오산시 북삼미로 119",
-   "homepage": "http://"
-  },
-  {
    "id": "7531013",
    "name": "신봉고등학교",
    "region": "경기도",
@@ -13664,17 +13576,6 @@
    "homepage": "http://yibio-h.goeyi.kr"
   },
   {
-   "id": "7531632",
-   "name": "용인반도체고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 용인시 처인구 남사읍 남산로 7",
-   "homepage": "http://"
-  },
-  {
    "id": "7530778",
    "name": "용인백현고등학교",
    "region": "경기도",
@@ -13805,17 +13706,6 @@
    "coed": "남여공학",
    "address": "경기도 파주시 와석순환로 267",
    "homepage": "https://unjeong-h.goepj.kr/"
-  },
-  {
-   "id": "7531630",
-   "name": "운정중앙고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 파주시 물향기1로 141",
-   "homepage": "http://"
   },
   {
    "id": "7530941",
@@ -14665,17 +14555,6 @@
    "homepage": "http://www.csia.hs.kr"
   },
   {
-   "id": "7531631",
-   "name": "청아고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 광주시 광주대로 178",
-   "homepage": "http://"
-  },
-  {
    "id": "7530127",
    "name": "청운고등학교",
    "region": "경기도",
@@ -15468,17 +15347,6 @@
    "homepage": "https://hwasu-h.goegy.kr"
   },
   {
-   "id": "7531626",
-   "name": "화양고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 평택시 현덕면 운정2길 1",
-   "homepage": "http://"
-  },
-  {
    "id": "7530138",
    "name": "화정고등학교",
    "region": "경기도",
@@ -15554,17 +15422,6 @@
    "coed": "남여공학",
    "address": "경기도 의정부시 부용로 165",
    "homepage": " https://hyoja-h.goeujb.kr"
-  },
-  {
-   "id": "7531624",
-   "name": "훈민고등학교",
-   "region": "경기도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경기도 의정부시 홈다리길 10",
-   "homepage": "http://"
   },
   {
    "id": "7530924",
@@ -16863,17 +16720,6 @@
    "coed": "여",
    "address": "강원특별자치도 횡성군 횡성읍 횡성로 252",
    "homepage": "http://hs.gwe.hs.kr"
-  },
-  {
-   "id": "       ",
-   "name": "(가칭)오송2고등학교",
-   "region": "충청북도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "충청북도 청주시 흥덕구 오송읍 오송생명12로 102-24",
-   "homepage": "http://"
   },
   {
    "id": "8000032",
@@ -21595,17 +21441,6 @@
    "homepage": "http://yedang.hs.jne.kr"
   },
   {
-   "id": "7140438",
-   "name": "오룡고등학교",
-   "region": "전남광주통합특별시(전남)",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "전라남도 무안군 일로읍 오룡번영로 62",
-   "homepage": "http://"
-  },
-  {
    "id": "7140249",
    "name": "옥과고등학교",
    "region": "전남광주통합특별시(전남)",
@@ -25500,17 +25335,6 @@
    "homepage": "http://jangyu-h.gne.go.kr"
   },
   {
-   "id": "9010742",
-   "name": "장평고등학교",
-   "region": "경상남도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경상남도 거제시 장평2로2길 22-9",
-   "homepage": "http://"
-  },
-  {
    "id": "9010699",
    "name": "증산고등학교",
    "region": "경상남도",
@@ -25685,17 +25509,6 @@
    "coed": "여",
    "address": "경상남도 창원시 진해구 병암북로4번길 41",
    "homepage": "http://jhsehwayeo-h.gne.go.kr"
-  },
-  {
-   "id": "9010741",
-   "name": "진해신항고등학교",
-   "region": "경상남도",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "경상남도 창원시 진해구 신항동로 227",
-   "homepage": "http://"
   },
   {
    "id": "9010067",
@@ -26499,17 +26312,6 @@
    "coed": "남여공학",
    "address": "제주특별자치도 제주시 용담로 65",
    "homepage": "http://jnuh.jje.hs.kr"
-  },
-  {
-   "id": "9290227",
-   "name": "제주미래고등학교",
-   "region": "제주특별자치도",
-   "type": "특성화고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "제주특별자치도 제주시 1100로 3213",
-   "homepage": "https://school.jje.go.kr/mirae"
   },
   {
    "id": "9290071",
