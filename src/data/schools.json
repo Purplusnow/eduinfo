@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T16:59:56.275Z",
+ "updatedAt": "2026-12-19T21:14:10.858Z",
  "items": [
   {
    "id": "7010057",
@@ -4941,14 +4941,14 @@
    "homepage": "http://www.hsgh.hs.kr"
   },
   {
-   "id": "7150400",
+   "id": "B552516",
    "name": "한국과학영재학교",
    "region": "부산광역시",
    "type": "특목고",
    "track": null,
    "founding": "국립",
    "coed": "남여공학",
-   "address": null,
+   "address": "부산광역시 부산진구 백양관문로 105-47",
    "homepage": "http://"
   },
   {
@@ -6118,17 +6118,6 @@
    "homepage": "http://hwawon.dge.hs.kr/"
   },
   {
-   "id": "7240458",
-   "name": "효령고등학교",
-   "region": "대구광역시",
-   "type": "특성화고",
-   "track": null,
-   "founding": "공립",
-   "coed": "남여공학",
-   "address": "대구광역시 군위군 효령면 중리길 6-25",
-   "homepage": "https://hr.dge.hs.kr/"
-  },
-  {
    "id": "7240106",
    "name": "효성여자고등학교",
    "region": "대구광역시",
@@ -6919,17 +6908,6 @@
    "coed": "남여공학",
    "address": "인천광역시 미추홀구 석정로 165",
    "homepage": "ipa.icehs.kr"
-  },
-  {
-   "id": "7310645",
-   "name": "인천도담고등학교",
-   "region": "인천광역시",
-   "type": "일반고",
-   "track": null,
-   "founding": "공립",
-   "coed": "여",
-   "address": "인천광역시 서해구 청라커낼로 217",
-   "homepage": "http://"
   },
   {
    "id": "7310191",
@@ -8337,7 +8315,7 @@
    "founding": "공립",
    "coed": "남여공학",
    "address": "전남광주통합특별시 서구 풍암신흥로39번길 20",
-   "homepage": "http://pungam.gen.hs.kr"
+   "homepage": "https://npungam.jge.hs.kr/"
   },
   {
    "id": "7140356",
