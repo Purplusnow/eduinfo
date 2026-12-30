@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-30T06:16:02.101Z",
+ "updatedAt": "2026-12-30T14:24:39.210Z",
  "items": [
+  {
+   "id": "d998f3b4c3d2",
+   "title": "2027학년도 경기도 고등학교 신입생 추가모집 현황 안내",
+   "url": "https://satp.goe.go.kr/intro.do#notice-309",
+   "date": "2026-12-30T03:00:00.000Z",
+   "firstSeen": "2026-12-30T14:24:39.210Z",
+   "source": "경기도교육청 고등학교 입학전학 포털",
+   "sourceId": "hs-gyeonggi",
+   "summary": "2027학년도 경기도 고등학교 신입생 추가모집 현황을 다음과 같이 안내합니다. * 자세한 내용은 해당 학교로 문의하여 주시기 바랍니다. 1. 추가모집 ...",
+   "categories": [
+    "jeongsi",
+    "highschool"
+   ]
+  },
   {
    "id": "e391ced8ff5d",
    "title": "NEW 2027학년도 강원특별자치도 학교장입학전형 고등학교 추가 모집 안내_수정",
@@ -16,7 +30,7 @@
   },
   {
    "id": "3cc7b23f8bfd",
-   "title": "새글2027학년도 학산고등학교 입학전형 추가모집 시행 요강(안)",
+   "title": "2027학년도 학산고등학교 입학전형 추가모집 시행 요강(안)",
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585125",
    "date": "2026-12-29T03:00:00.000Z",
    "firstSeen": "2026-12-29T07:00:41.436Z",
@@ -30,7 +44,7 @@
   },
   {
    "id": "43555c1415c7",
-   "title": "새글2027학년도 청산고등학교 신입생 추가모집 공고",
+   "title": "2027학년도 청산고등학교 신입생 추가모집 공고",
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585140",
    "date": "2026-12-29T03:00:00.000Z",
    "firstSeen": "2026-12-29T07:00:41.436Z",
@@ -44,7 +58,7 @@
   },
   {
    "id": "dc3e59ad1964",
-   "title": "새글2027학년도 황간고등학교 신입생 추가모집 입학전형 시행 요강",
+   "title": "2027학년도 황간고등학교 신입생 추가모집 입학전형 시행 요강",
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585121",
    "date": "2026-12-29T03:00:00.000Z",
    "firstSeen": "2026-12-29T07:00:41.436Z",
@@ -58,7 +72,7 @@
   },
   {
    "id": "2ccd08fe9445",
-   "title": "새글2027학년도 중앙탑고등학교 신입생 추가모집 입학전형 요강",
+   "title": "2027학년도 중앙탑고등학교 신입생 추가모집 입학전형 요강",
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585089",
    "date": "2026-12-29T03:00:00.000Z",
    "firstSeen": "2026-12-29T07:00:41.436Z",
@@ -72,7 +86,7 @@
   },
   {
    "id": "cca022da16ce",
-   "title": "새글2027학년도 제천여자고등학교 신입생 추가모집 입학전형 시행 요강",
+   "title": "2027학년도 제천여자고등학교 신입생 추가모집 입학전형 시행 요강",
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585080",
    "date": "2026-12-29T03:00:00.000Z",
    "firstSeen": "2026-12-29T07:00:41.436Z",
@@ -86,7 +100,7 @@
   },
   {
    "id": "eb421a69e0b7",
-   "title": "새글2027학년도 진천고등학교 신입생 추가모집 입학전형 시행 요강",
+   "title": "2027학년도 진천고등학교 신입생 추가모집 입학전형 시행 요강",
    "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585077",
    "date": "2026-12-29T03:00:00.000Z",
    "firstSeen": "2026-12-29T07:00:41.436Z",
@@ -1176,7 +1190,7 @@
   },
   {
    "id": "89e2b57a4039",
-   "title": "2027학년도 타시도 고등학교 입학예정자 중 [강원특별자치도내 고등학교 입학 전 전입] 학생 배정 계획",
+   "title": "2027학년도 타시도 고등학교 입학예정자 중 [강원도내 고등학교 입학 전 전입] 학생 배정 계획",
    "url": "https://www.gwe.go.kr/main/bbs/view.do?key=bTIzMDcyMTA2MDM1MTM%3D&bbsSn=56871",
    "date": "2026-10-13T03:00:00.000Z",
    "firstSeen": "2026-10-13T10:32:22.290Z",
@@ -1241,7 +1255,7 @@
   },
   {
    "id": "91dc5640adec",
-   "title": "2027학년도 강원특별자치도 일반고 입학예정자 중 타시도 전출 예정 학생에 대한 시도별 입학 전 배정 계획 안내 (지속 업데이트 중)",
+   "title": "2027학년도 강원 일반고 입학예정자 중 타시도 전출 예정 학생에 대한 시도별 입학 전 배정 계획 안내",
    "url": "https://www.gwe.go.kr/main/bbs/view.do?key=bTIzMDcyMTA2MDM1MTM%3D&bbsSn=56731",
    "date": "2026-10-08T03:00:00.000Z",
    "firstSeen": "2026-10-08T00:58:53.570Z",
