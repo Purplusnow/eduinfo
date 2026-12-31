@@ -1,6 +1,33 @@
 {
- "updatedAt": "2026-12-30T21:19:31.614Z",
+ "updatedAt": "2026-12-31T06:14:22.232Z",
  "items": [
+  {
+   "id": "2c1782989685",
+   "title": "2027학년도 서울특별시교육감 선발 후기고등학교 입학전 배정 시행 계획",
+   "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1068&q_bbsDocNo=20261231141243588",
+   "date": "2026-12-31T03:00:00.000Z",
+   "firstSeen": "2026-12-31T06:14:22.232Z",
+   "source": "서울시교육청 고입자료실",
+   "sourceId": "hs-seoul",
+   "summary": "",
+   "categories": [
+    "highschool"
+   ]
+  },
+  {
+   "id": "53572e353068",
+   "title": "새글2027학년도 보은고등학교 신입생 추가모집 시행 요강",
+   "url": "https://www.cbe.go.kr/cbe/na/ntt/selectNttInfo.do?mi=11465&bbsId=1779&nttSn=1585262",
+   "date": "2026-12-31T03:00:00.000Z",
+   "firstSeen": "2026-12-31T06:14:22.232Z",
+   "source": "충북교육청 고입시",
+   "sourceId": "hs-chungbuk",
+   "summary": "",
+   "categories": [
+    "jeongsi",
+    "highschool"
+   ]
+  },
   {
    "id": "d998f3b4c3d2",
    "title": "2027학년도 경기도 고등학교 신입생 추가모집 현황 안내",
@@ -12,6 +39,19 @@
    "summary": "2027학년도 경기도 고등학교 신입생 추가모집 현황을 다음과 같이 안내합니다. * 자세한 내용은 해당 학교로 문의하여 주시기 바랍니다. 1. 추가모집 ...",
    "categories": [
     "jeongsi",
+    "highschool"
+   ]
+  },
+  {
+   "id": "035fe1232881",
+   "title": "군자디지털과학고등학교, ⌜사랑의 나눔 플리마켓⌟ 수익금 전액 기부, 학생 주도로 나눔 실천",
+   "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387396",
+   "date": "2026-12-30T03:00:00.000Z",
+   "firstSeen": "2026-12-31T06:14:22.232Z",
+   "source": "경기도교육청 보도자료",
+   "sourceId": "hs-gyeonggi",
+   "summary": "",
+   "categories": [
     "highschool"
    ]
   },
